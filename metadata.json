@@ -1,0 +1,6 @@
+{
+  "name": "LearnForwardSTEM",
+  "description": "Student-operated peer-mentorship tutoring registrar and workspace dashboard for Mathematics and Computer Science tracks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
